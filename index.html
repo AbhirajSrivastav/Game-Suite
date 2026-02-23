@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Suite - 8 Interactive Browser Games</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>🎮 Game Suite</h1>
+        <p>8 Interactive Browser-Based Games</p>
+    </header>
+
+    <main class="game-menu">
+        <div class="game-card" data-game="tic-tac-toe">
+            <div class="game-icon">⭕❌</div>
+            <h3>Tic Tac Toe</h3>
+            <p>Classic two-player game</p>
+        </div>
+        <div class="game-card" data-game="memory-match">
+            <div class="game-icon">🃏</div>
+            <h3>Memory Match</h3>
+            <p>Find matching pairs</p>
+        </div>
+        <div class="game-card" data-game="snake">
+            <div class="game-icon">🐍</div>
+            <h3>Snake</h3>
+            <p>Classic snake game</p>
+        </div>
+        <div class="game-card" data-game="pong">
+            <div class="game-icon">🏓</div>
+            <h3>Pong</h3>
+            <p>Classic paddle game</p>
+        </div>
+        <div class="game-card" data-game="whack-a-mole">
+            <div class="game-icon">🐹</div>
+            <h3>Whack-a-Mole</h3>
+            <p>Hit the moles!</p>
+        </div>
+        <div class="game-card" data-game="rock-paper-scissors">
+            <div class="game-icon">✊✋✌️</div>
+            <h3>Rock Paper Scissors</h3>
+            <p>Play against AI</p>
+        </div>
+        <div class="game-card" data-game="color-guess">
+            <div class="game-icon">🎨</div>
+            <h3>Color Guess</h3>
+            <p>Guess the color</p>
+        </div>
+        <div class="game-card" data-game="sudoku">
+            <div class="game-icon">🔢</div>
+            <h3>Sudoku</h3>
+            <p>Number puzzle</p>
+        </div>
+    </main>
+
+    <div id="game-container" class="game-container hidden">
+        <button id="back-btn">← Back to Menu</button>
+        <div id="game-area"></div>
+        <div id="game-score"></div>
+    </div>
+
+    <script src="games/tic-tac-toe.js"></script>
+    <script src="games/memory-match.js"></script>
+    <script src="games/snake.js"></script>
+    <script src="games/pong.js"></script>
+    <script src="games/whack-a-mole.js"></script>
+    <script src="games/rock-paper-scissors.js"></script>
+    <script src="games/color-guess.js"></script>
+    <script src="games/sudoku.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
